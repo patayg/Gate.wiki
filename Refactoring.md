@@ -8,3 +8,7 @@ The GATE source code is full of default and fallback values (e.g. when a file is
 if (nVerboseLevel > 2)
     G4cout << "SomePartOfCode::MessageText" << G4endl;
 ```
+already available solution:
+```c++
+GateMessage("PartOfCode", loglevel, "messagetext")
+```
